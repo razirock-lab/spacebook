@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spacebook</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #181830;
+      color: #fffbe6;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      text-align: center;
+    }
+    h1 {
+      margin-top: 0.5em;
+      margin-bottom: 0.5em;
+      color: #ffd700;
+      text-shadow: 0 2px 10px #222, 0 0 4px #ffec8b;
+    }
+    .sun-section {
+      margin-bottom: 2em;
+    }
+    .glow-button {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background-color: rgb(255, 196, 0);
+      border: none;
+      box-shadow: 0 0 15px 5px rgba(255, 255, 183, 0.6),
+                  0 0 30px 10px rgba(255, 255, 255, 0.4),
+                  0 0 45px 15px rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+      transition:
+        box-shadow 0.3s ease,
+        width 0.4s ease,
+        height 0.4s ease;
+      display: block;
+      margin: 0 auto;
+    }
+    .glow-button:hover {
+      box-shadow: 0 0 25px 10px rgba(255, 237, 158, 0.8),
+                  0 0 50px 20px rgba(255, 255, 214, 0.6),
+                  0 0 70px 30px rgba(255, 255, 137, 0.4);
+    }
+    .glow-button.expanded {
+      width: 200px;
+      height: 200px;
+      box-shadow: 0 0 40px 20px rgba(255, 198, 40, 0.9),
+                  0 0 70px 35px rgba(255, 255, 255, 0.7),
+                  0 0 100px 50px rgba(255, 255, 255, 0.5);
+    }
+    #above-text,
+    #below-text {
+      text-align: center;
+      transition: margin 0.4s ease;
+    }
+    #above-text {
+      margin-bottom: 20px;
+    }
+    #below-text {
+      margin-top: 20px;
+    }
+    #above-text.pushed {
+      margin-bottom: 140px;
+    }
+    #below-text.pushed {
+      margin-top: 140px;
+    }
+    img {
+      margin-top: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 24px 4px rgba(255,215,0,.25);
+      max-width: 100%;
+      height: auto;
+    }
+    .info-list {
+      text-align: left;
+      margin: 2em auto;
+      max-width: 700px;
+      background: rgba(0,0,0,.3);
+      padding: 1.5em;
+      border-radius: 14px;
+      box-shadow: 0 2px 24px 1px #ffd70044;
+      color: #fffbe6;
+    }
+    .info-list b {
+      color: #ffd700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>The Solar System</h1>
+    <div class="sun-section">
+      <div id="sundiv"></div>
+      <h1>The Sun</h1>
+      <div id="above-text"></div>
+      <button id="glowBtn" class="glow-button" title="Click to expand the Sun!"></button>
+      <div id="below-text"></div>
+    </div>
+    <div class="info-list">
+      <p><b>1. What is the Sun?</b><br>
+        The Sun is a giant ball of hot plasma made mostly of hydrogen (about 74%) and helium (about 24%).<br>
+        It is a medium-sized star located at the center of our solar system.<br>
+        Its gravity holds the solar system together, keeping planets, comets, and asteroids in orbit.<br><br>
+
+        <b>2. How Big is the Sun?</b><br>
+        The Sun has a diameter of about 1.39 million kilometers (864,000 miles).<br>
+        You could fit over 1 million Earths inside the Sun!<br><br>
+
+        <b>3. How Old is the Sun?</b><br>
+        The Sun is about 4.6 billion years old.<br>
+        It’s roughly halfway through its life cycle. It has about 5 billion years left before it dies.<br><br>
+
+        <b>4. How Does the Sun Produce Energy?</b><br>
+        The Sun generates energy through a process called nuclear fusion.<br>
+        In its core, hydrogen atoms fuse to form helium, releasing huge amounts of energy as light and heat.<br><br>
+
+        <b>5. What is the Goldilocks Zone?</b><br>
+        The Goldilocks Zone (or habitable zone) is the perfect distance from a star where a planet can have liquid water — not too hot, not too cold.<br>
+        Earth is in the Sun’s Goldilocks Zone, which is why life can exist here.<br><br>
+
+        <b>6. Will the Sun Go Supernova?</b><br>
+        No, the Sun is not massive enough to go supernova.<br>
+        Instead, in about 5 billion years, it will become a red giant, then shed its outer layers, and end up as a white dwarf.<br><br>
+
+        <b>7. What Happens When the Sun Dies?</b><br>
+        In about 5 billion years:<br>
+        - The Sun will expand into a red giant and engulf Mercury, Venus, and possibly Earth.<br>
+        - It will shed its outer layers, creating a planetary nebula.<br>
+        - The core will remain as a white dwarf — a hot, dense stellar remnant that will slowly cool over time.<br><br>
+
+        <b>8. How Important is the Sun?</b><br>
+        - It provides light and heat, making life possible on Earth.<br>
+        - It drives weather and ocean currents.<br>
+        - Plants use sunlight for photosynthesis, producing oxygen.<br><br>
+
+        <b>9. Solar Flares & Space Weather</b><br>
+        The Sun sometimes releases bursts of energy called solar flares.<br>
+        These can cause auroras (northern and southern lights) and sometimes disrupt satellites and power grids.<br><br>
+
+        <b>10. Fun Facts:</b><br>
+        - Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.<br>
+        - The Sun accounts for 99.86% of the total mass of the solar system.<br>
+        - The Sun rotates, but not all at the same speed — its equator rotates faster than its poles.<br><br>
+      </p>
+    </div>
+    <img width="500" height="300" src="https://media.cnn.com/api/v1/images/stellar/prod/210517162258-01-solar-orbiter-coronal-mass-ejection-screengrab.jpg?q=w_3584,h_2016,x_0,y_0,c_fill" alt="Solar Orbiter Coronal Mass Ejection">
+  </div>
+
+  <script>
+    const btn = document.getElementById('glowBtn');
+    const aboveText = document.getElementById('above-text');
+    const belowText = document.getElementById('below-text');
+
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('expanded');
+      aboveText.classList.toggle('pushed');
+      belowText.classList.toggle('pushed');
+    });
+  </script>
+</body>
+</html>
